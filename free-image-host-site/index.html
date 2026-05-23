@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Image CDN</title>
+  <meta name="description" content="Бесплатный мини-сайт для хранения изображений и получения прямых ссылок.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="header">
+    <div>
+      <p class="eyebrow">Free Image CDN</p>
+      <h1>Моя галерея изображений</h1>
+      <p class="lead">
+        Загружай изображения в папку <code>images</code> и используй прямые ссылки на них на других сайтах.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="info-card">
+      <h2>Как получить прямую ссылку</h2>
+      <p>
+        После публикации на GitHub Pages ссылка будет выглядеть так:
+      </p>
+      <pre><code>https://USERNAME.github.io/REPOSITORY/images/banner-1.png</code></pre>
+      <p>
+        Замени <code>USERNAME</code>, <code>REPOSITORY</code> и имя файла на свои данные.
+      </p>
+    </section>
+
+    <section class="gallery">
+      <article class="card">
+        <div class="placeholder">PNG / JPG / WEBP</div>
+        <h3>banner-1.png</h3>
+        <p>Пример ссылки:</p>
+        <pre><code>images/banner-1.png</code></pre>
+      </article>
+
+      <article class="card">
+        <div class="placeholder">Promo image</div>
+        <h3>promo-bg.jpg</h3>
+        <p>Пример ссылки:</p>
+        <pre><code>images/promo-bg.jpg</code></pre>
+      </article>
+
+      <article class="card">
+        <div class="placeholder">Logo</div>
+        <h3>logo.webp</h3>
+        <p>Пример ссылки:</p>
+        <pre><code>images/logo.webp</code></pre>
+      </article>
+    </section>
+
+    <section class="info-card">
+      <h2>Пример вставки на другой сайт</h2>
+      <h3>HTML</h3>
+      <pre><code>&lt;img src="https://USERNAME.github.io/REPOSITORY/images/banner-1.png" alt="Banner"&gt;</code></pre>
+
+      <h3>CSS background</h3>
+      <pre><code>background-image: url("https://USERNAME.github.io/REPOSITORY/images/promo-bg.jpg");</code></pre>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Hosted for free with GitHub Pages.</p>
+  </footer>
+</body>
+</html>
